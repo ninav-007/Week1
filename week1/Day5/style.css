@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TOPIC 1: CSS GRID */
+.gallery {
+    display: grid;
+    /* This creates a responsive grid that fits as many columns as possible */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px; /* Spacing between grid items */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Card Container */
+.card {
+    border-radius: 10px;
+    overflow: hidden; /* CRITICAL: This keeps the zoomed image inside the box */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    
+    /* TOPIC 3: ANIMATIONS (Entry Animation) */
+    /* This makes the cards fade in when the page loads */
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    
+    /* TOPIC 2: TRANSITIONS */
+    /* "transform" is the property we want to animate */
+    transition: transform 0.4s ease; 
+}
+
+/* TOPIC 2: HOVER EFFECT */
+.card:hover img {
+    transform: scale(1.1); /* Zooms the image in by 10% */
+}
+
+/* TOPIC 3: KEYFRAMES DEFINITION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

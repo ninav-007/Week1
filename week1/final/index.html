@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="menu-icon">☰</div>
+            <div class="logo">YouTube <span style="font-size: 10px;">IN</span></div>
+        </div>
+        
+        <div class="nav-center">
+            <input type="text" placeholder="Search" class="search-bar">
+            <button class="search-btn">🔍</button>
+            <div class="mic-icon">🎤</div>
+        </div>
+        
+        <div class="nav-right">
+            <button id="theme-toggle" onclick="toggleTheme()">🌙</button>
+            <div class="user-profile">👤</div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="nav-link">🏠 Home</div>
+            <div class="nav-link">🔥 Shorts</div>
+            <div class="nav-link">📺 Subscriptions</div>
+            <hr>
+            <div class="nav-link">📚 Library</div>
+            <div class="nav-link">🕒 History</div>
+        </aside>
+
+        <main class="video-grid">
+            <div class="video-card">
+                <div class="thumbnail"></div>
+                <div class="video-info">
+                    <div class="channel-icon"></div>
+                    <div class="details">
+                        <h4>Building a YouTube Clone</h4>
+                        <p>Coding Channel</p>
+                        <p>10K views • 2 hours ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card"><div class="thumbnail"></div><div class="video-info"><div class="channel-icon"></div><div class="details"><h4>CSS Grid Tutorial</h4><p>Web Devs</p><p>50K views • 1 day ago</p></div></div></div>
+            <div class="video-card"><div class="thumbnail"></div><div class="video-info"><div class="channel-icon"></div><div class="details"><h4>Flexbox Explained</h4><p>Frontend Masters</p><p>1M views • 1 week ago</p></div></div></div>
+            <div class="video-card"><div class="thumbnail"></div><div class="video-info"><div class="channel-icon"></div><div class="details"><h4>Responsive Design</h4><p>Design Daily</p><p>12K views • 5 hours ago</p></div></div></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

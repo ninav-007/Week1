@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Even/Odd Checker</h2>
+    <input type="number" id="numberInput" placeholder="Enter a number">
+    <button onclick="checkEvenOdd()">Check</button>
+    <p id="resultText"></p>
+
+    <script>
+        function checkEvenOdd() {
+            // 1. Get the value from the input
+            let num = document.getElementById("numberInput").value;
+            
+            // 2. Logic Check
+            if (num % 2 === 0) {
+                document.getElementById("resultText").textContent = num + " is Even.";
+            } else {
+                document.getElementById("resultText").textContent = num + " is Odd.";
+            }
+        }
+    </script>
+</body>
+</html>
